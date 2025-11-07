@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brand Fashion Group — Home</title>
+  <meta name="description" content="Brand Fashion Group — colourful South African fashion for modern trendsetters. Shop dresses, jackets, streetwear and accessories." />
+  <meta name="keywords" content="fashion, clothing, brand fashion group, dresses, jackets, South Africa, streetwear" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Brand Fashion Group</a>
+
+      <button id="nav-toggle" aria-label="Open navigation">☰</button>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Colour. Culture. Confidence.</h1>
+          <p>Bold collections designed in South Africa — vibrant styles for everyday life and special moments.</p>
+          <a class="btn" href="products.html">Shop New Arrivals</a>
+        </div>
+        <div class="hero-image">
+          <img src="_images/hero-look.jpg" alt="Model wearing Brand Fashion Group colourful outfit">
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2>Featured Collections</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="_images/collection-casual.jpg" alt="Casual collection preview">
+          <h3>Everyday Luxe</h3>
+          <p>Comfort-forward designs with a colourful twist.</p>
+          <a href="products.html#everyday" class="card-link">Explore</a>
+        </article>
+
+        <article class="card">
+          <img src="_images/collection-street.jpg" alt="Streetwear collection preview">
+          <h3>Street Bold</h3>
+          <p>Statement streetwear for the urban wardrobe.</p>
+          <a href="products.html#street" class="card-link">Explore</a>
+        </article>
+
+        <article class="card">
+          <img src="_images/collection-luxe.jpg" alt="Luxury collection preview">
+          <h3>Evening Glow</h3>
+          <p>Elevated pieces for special nights.</p>
+          <a href="products.html#luxe" class="card-link">Explore</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <h2>Stay in the loop</h2>
+      <p>Sign up for drops, discounts and style inspo.</p>
+      <form action="mailto:hello@brandfashiongroup.co.za" method="post" enctype="text/plain" class="newsletter-form">
+        <input type="email" name="email" placeholder="Your email address" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Brand Fashion Group</h3>
+        <p>Vibrant, local fashion created for confident people. Based in Johannesburg, South Africa.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <p>Email: hello@brandfashiongroup.co.za</p>
+        <p>Phone: +27 11 234 5678</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Brand Fashion Group — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
